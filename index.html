@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubix Cube Solver</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Interactive Rubik's Cube Solver</h1>
+      <div class="cubes-container">
+        <div class="cube-wrapper">
+          <canvas id="virtual-cube-1"></canvas>
+        </div>
+        <div class="cube-wrapper">
+          <canvas id="virtual-cube-2"></canvas>
+        </div>
+      </div>
+
+      <div class="camera-feed">
+        <video id="video" autoplay playsinline></video>
+        <div class="face-indicator">
+          Current Face: <span id="current-face">Front</span>
+        </div>
+      </div>
+      <div class="captured-faces">
+        <div class="face-preview" id="front-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+        <div class="face-preview" id="back-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+        <div class="face-preview" id="top-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+        <div class="face-preview" id="bottom-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+        <div class="face-preview" id="left-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+        <div class="face-preview" id="right-preview">
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+          <div class="face-square"></div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="capture-btn">Capture Face</button>
+        <button id="next-face-btn">Next Face</button>
+        <button id="solve-btn">Solve Cube</button>
+      </div>
+      <div class="instructions">
+        <h3>How to use:</h3>
+        <ol>
+          <li>Allow camera access when prompted</li>
+          <li>Position your Rubik's Cube so one face is clearly visible</li>
+          <li>Click "Capture Face" to capture the current face</li>
+          <li>
+            Click "Next Face" and rotate your physical cube to capture the next
+            face
+          </li>
+          <li>After capturing all 6 faces, the Solve button will be enabled</li>
+          <li>Click "Solve" to see the solution steps</li>
+        </ol>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
